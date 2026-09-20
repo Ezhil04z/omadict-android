@@ -26,12 +26,15 @@ suggestions) ships **inside the app** — no internet required for the core sear
 Requirements: **Android 6.0+** (minSdk 23), with "install from unknown apps"
 allowed.
 
-1. Download `OMADICT-debug.apk` from the [repo root](https://github.com/Ezhil04z/omadict-android).
-2. Open the downloaded file in your file manager, or on the download page tap the
+**[Download OMADICT-debug.apk (5.6 MB)](https://github.com/Ezhil04z/omadict-android/raw/main/OMADICT-debug.apk)**
+
+Tap the link above and the `.apk` downloads straight to your phone. Then:
+
+1. Open the downloaded file in your file manager, or on the download page tap the
    notification / "Open" prompt.
-3. If prompted, allow your browser or file manager to **install unknown apps**
+2. If prompted, allow your browser or file manager to **install unknown apps**
    (Settings → Apps → the app → *Install unknown apps*).
-4. Install and open **OMADICT**.
+3. Install and open **OMADICT**.
 
 > **Note:** this is a debug-signed build (fingerprint used exclusively for
 > sideloading). It is unsigned for the Play Store and will never appear there.
