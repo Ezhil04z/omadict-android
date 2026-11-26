@@ -1,7 +1,6 @@
 # OMADICT
 
-#OMADICT WEBSITE 
-  [OMADICT](https://omadict-web.vercel.app/)
+  [OMADICT](https://omadict-web.vercel.app/) WEBSITE 
                                             ---POWERED BY VERCEL.APP
 
 A fast, offline-first English dictionary. Built for **Omarchy** and packaged as an
